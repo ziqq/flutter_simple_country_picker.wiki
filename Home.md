@@ -1,1 +1,1 @@
-Welcome to the flutter_simple_country_picker wiki!
+This is Flutter package that provides an easy-to-use country selection widget. It allows users to select a country from a comprehensive list of countries, making it simple to integrate country picking functionality into your Flutter applications. The package supports Android, iOS, and web platforms, and offers customization options for fonts and styles.
