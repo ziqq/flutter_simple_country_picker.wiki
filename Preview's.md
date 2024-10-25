@@ -1,0 +1,1 @@
+Here you can see all preview's of my CountryPicker package for platform: `Android`, `iOS`, `macOS`, `Web` and `Windows`.
