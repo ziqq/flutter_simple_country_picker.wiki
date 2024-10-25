@@ -1,1 +1,0 @@
-* **[`Android` and `iOS` Preview](https://github.com/ziqq/flutter_simple_country_picker/wiki/Mobile-preview)**
